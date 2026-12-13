@@ -8,7 +8,7 @@ I’m passionate about analyzing data to uncover insights and building secure di
 ---
 
 ### 🎓 Education
-- 🎓 Bachelor's in Computer Science, Information Security
+- 🎓 Bachelor's in Computer Science
 - 📜 IBM Cybersecurity Analyst Certificate
 - 📜 Google Data Analytics Certificate
 - 📜 ISC2 Certified in Cybersecurity (CC)
