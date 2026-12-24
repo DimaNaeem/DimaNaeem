@@ -1,11 +1,23 @@
+### 👋 Hi, I'm Dima Naeem Mirza
 
-### 👋 Hi, I'm Dima Naeem
+**Data Analyst | SQL, Power BI, Tableau, Excel**
 
-🎯 **Data Analyst | Cybersecurity Enthusiast | Full-Stack Developer**
+Computer Science graduate with a background in data analysis, web development, IT and cybersecurity.
 
-I’m passionate about analyzing data to uncover insights and building secure digital solutions. With hands-on experience in data analytics (SQL, Tableau, Power BI), cybersecurity tools (Wireshark, ZAP), and full-stack projects (Java, PHP, Spring Boot), I’m constantly learning and growing.
+### 📊 Featured Projects
+- [Grocery Promotion Analysis (SQL + Tableau)](https://github.com/DimaNaeem/Grocery-Promotion-Analysis-SQL-Tableau)
+- [Clothing Sales Dashboard (Power BI)](https://github.com/DimaNaeem/Amazon-Clothing-Sales-PowerBI)
+- [COVID-19 Analysis (SQL + Power BI)](https://github.com/DimaNaeem/Covid19-SQL-PowerBi)
+- [CyberSentinel (Python, RAG)](https://github.com/DimaNaeem/cybersentinel)
+- [IAM Dashboard (Java, Spring Boot)](https://github.com/DimaNaeem/iam-dashboard)
 
----
+### 🛠️ Tools
+SQL · Python · Power BI · Tableau · Excel · HTML/CSS/JavaScript · PHP · Java · Splunk · Wireshark · Git
+
+### 📜 Certificates
+Google Data Analytics · IBM Cybersecurity Analyst · ISC2 Certified in Cybersecurity
+
+[Portfolio](https://dimanaeem.github.io/DimaNaeem-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/dima-naeem-mirza/)
 
 ### 🎓 Education
 - 🎓 Bachelor's in Computer Science
@@ -13,19 +25,10 @@ I’m passionate about analyzing data to uncover insights and building secure di
 - 📜 Google Data Analytics Certificate
 - 📜 ISC2 Certified in Cybersecurity (CC)
 
----
-
-### 🧑‍💻 Portfolio Projects
-- 🔍 [COVID-19 Data Dashboard (SQL + Power BI)](https://github.com/DimaNaeem/Covid19-SQL-PowerBi)
-- 📈 [Sales Dashboard in Tableau](https://github.com/DimaNaeem/SalesDashboard-Tableau)
-- 🔐 [IAM Dashboard in Java & Spring Boot](https://github.com/DimaNaeem/IAM-Dashboard)
-- 🛒 [E-commerce Website (PHP & MySQL)](https://github.com/DimaNaeem/Ecommerce-Website)
-
----
 
 ### 🛠️ Tools & Technologies
-`SQL` | `Python` | `Power BI` | `Tableau` | `Java` | `Spring Boot` | `Thymeleaf` | `PHP` | `MySQL`  
-`Wireshark` | `ZAP` | `Splunk` | `Git/GitHub` | `Linux` | `HTML/CSS/JS`
+`SQL` | `Python` | `Power BI` | `Tableau` | `Java` | `Spring Boot` | `Thymeleaf` | `PHP` | `MySQL`  | AI | Computer Vision | RAG | GenAI
+`Wireshark` | `ZAP` | `Splunk` | 
 
 ---
 
